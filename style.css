@@ -9,3 +9,22 @@
 .metrics strong{display:block;color:var(--mint);font:600 19px 'Space Grotesk'}
 .metrics span{display:block;color:var(--muted);font-size:10px;line-height:1.4;margin-top:4px}
 @media(max-width:720px){.project-gallery{grid-template-columns:1fr 1fr}.project-gallery img{height:115px}.metrics{grid-template-columns:1fr 1fr}}
+
+/* Layout hardening: prevent project content and screenshots from widening the page */
+.section{grid-template-columns:190px minmax(0,1fr)}
+.section>div,.project{min-width:0;max-width:100%}
+.project{overflow:hidden}
+.project-gallery{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.project-gallery figure{min-width:0;width:100%}
+.project-gallery img{width:100%;max-width:100%;height:clamp(125px,15vw,190px);object-fit:contain;object-position:center;background:#080d10}
+.project-gallery figcaption{overflow-wrap:anywhere}
+.project-head{flex-wrap:wrap}
+.project p,.project li,.project small{overflow-wrap:anywhere}
+.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.metrics div{min-width:0}
+@media(max-width:720px){
+ .section{grid-template-columns:minmax(0,1fr)}
+ .project-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .project-gallery img{height:clamp(100px,28vw,150px)}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
