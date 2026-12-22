@@ -1,0 +1,9 @@
+track	software	version_or_build	purpose	provenance
+01-qc-trimming	SRA Toolkit	3.4.1	SRA retrieval	previous practical notes
+01-qc-trimming	FastQC	0.13.0	read QC	previous practical notes
+01-qc-trimming	Trimmomatic	0.39	paired-end trimming	previous practical notes
+02-microbial-assembly	FastQC; Cutadapt; Unicycler; Prokka; QUAST; CheckM2	TBD	QC, trimming, assembly, annotation and assessment	CV lists tools; exact versions to recover
+03-ecoli-alignment	BWA-MEM2	training executable reports 2.2.1	read alignment	manual specifies archive 2.3
+03-ecoli-alignment	SAMtools / HTSlib	1.19.2 / 1.19	BAM processing	alignment setup manual
+04-ecoli-snp	BWA; SAMtools; BCFtools	TBD	alignment and variant calling/annotation	Day 5 setup and SNP slides
+05-rnaseq-quantification	SAMtools; Subread/featureCounts; StringTie	TBD (manual examples: featureCounts 2.0.6; StringTie 2.2.1)	BAM inspection and gene/transcript quantification	Day 7 setup manual
