@@ -1,4 +1,6 @@
 # Selvakumar Nadar
+
+🌐 **Portfolio website:** https://selva2103.github.io/bioinformatics-portfolio/
 ### Bioinformatics | Genomics | Transcriptomics | NGS | Computational Biology
 
 M.Sc. Bioinformatics Student | Biotechnology Graduate
@@ -45,7 +47,7 @@ A bioinformatics research platform for exploring genes, proteins, domains, struc
 
 **Live application:** https://research-co-pilot-us3x.vercel.app
 
-### 2. NGS Data Analysis — Internship Work
+### 2. NGS Quality Control & Read Preprocessing — Internship Work
 
 Currently undertaking an NGS analysis internship at Shodaka.
 
@@ -56,6 +58,8 @@ Areas of exposure:
 - Read preprocessing using Trimmomatic.
 - Understanding sequencing quality metrics.
 - Pipeline evaluation and execution.
+
+One paired-end preprocessing exercise used Trimmomatic with `LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50`. From 961,462 input read pairs, 908,217 pairs (94.46%) survived as paired reads; 3,239 pairs (0.34%) were dropped. FastQC was run before and after trimming.
 
 **Status:** Ongoing internship.
 
