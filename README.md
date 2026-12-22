@@ -45,22 +45,7 @@ A bioinformatics research platform for exploring genes, proteins, domains, struc
 
 **Live application:** https://research-co-pilot-us3x.vercel.app
 
-### 2. VaxiFlow — Reverse Vaccinology Platform
-
-An ongoing computational platform designed to support reverse vaccinology research.
-
-Planned workflow includes:
-- Genome annotation.
-- Pan-genome analysis.
-- Essential gene identification.
-- Human homology screening.
-- Subcellular localisation.
-- Antigenicity and allergenicity assessment.
-- Candidate prioritisation.
-
-**Status:** Development and pipeline integration.
-
-### 3. NGS Data Analysis — Internship Work
+### 2. NGS Data Analysis — Internship Work
 
 Currently undertaking an NGS analysis internship at Shodaka.
 
@@ -90,5 +75,5 @@ Bioinformatics Analyst | Genomics Analyst | NGS Analyst | Transcriptomics Analys
 ## Connect
 
 - GitHub: https://github.com/selva2103
-- LinkedIn: Add your LinkedIn profile URL
-- Email: Add your professional email address
+- LinkedIn: https://www.linkedin.com/in/selvakumar-james-nadar/
+- Email: nadarselvak@gmail.com
