@@ -1,0 +1,6 @@
+track	dataset_or_accession	organism_or_context	reference_or_annotation	status_and_provenance
+01-qc-trimming	SRR9075827	organism not recorded in current notes	not specified	previous paired-end run stats recorded; original reports not yet committed
+02-microbial-assembly	TBD	microbial isolate; organism/strain to confirm	TBD	workflow exposure documented in CV; run-level details not supplied
+03-ecoli-alignment	SRR6671556	E. coli OH-17-16416	GCA_020349125.1	training manual specifies trimmed paired FASTQ and pre-indexed reference
+04-ecoli-snp	TBD	E. coli K-12 MG1655	GCF_000005845.2; ecoli_bcftools_csq.gff3	setup guide gives reference files; run accession not identified
+05-rnaseq-quantification	SRR12576412;SRR12576415	RNA-seq samples; conditions to verify	GENCODE v19 GTF	prepared BAM/BAI inputs specified; sample labels must be verified
