@@ -81,3 +81,10 @@ Bioinformatics Analyst | Genomics Analyst | NGS Analyst | Transcriptomics Analys
 - GitHub: https://github.com/selva2103
 - LinkedIn: https://www.linkedin.com/in/selvakumar-james-nadar/
 - Email: nadarselvak@gmail.com
+
+
+## End-to-End NGS Workflows
+
+A structured documentation repository covering raw-read QC and trimming, microbial assembly/annotation, E. coli DNA-seq alignment, a separate SNP identification practical, and RNA-seq quantification.
+
+[Explore NGS workflow documentation](https://github.com/selva2103/bioinformatics-portfolio/tree/main/projects/end-to-end-ngs-workflows)
