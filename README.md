@@ -1,90 +1,63 @@
 # Selvakumar Nadar
 
-🌐 **Portfolio website:** https://selva2103.github.io/bioinformatics-portfolio/
-### Bioinformatics | Genomics | Transcriptomics | NGS | Computational Biology
+### Bioinformatics · Genomics · NGS Analysis · Computational Biology
 
-M.Sc. Bioinformatics Student | Biotechnology Graduate
+**M.Sc. Bioinformatics Student | Biotechnology Graduate**
 
-I am an aspiring bioinformatics professional interested in genomics, transcriptomics, next-generation sequencing, computational biology and AI-driven biological research.
+Portfolio website: https://selva2103.github.io/bioinformatics-portfolio/
 
-Currently gaining practical experience in NGS data analysis, quality control, tool evaluation and bioinformatics workflows through an ongoing internship.
+I am building practical experience in next-generation sequencing, bacterial genomics, genome annotation, protein bioinformatics and computational approaches to biological research.
 
----
-
-## Technical Interests
-
-- **Genomics:** Gene annotation, genome analysis and variant interpretation.
-- **Transcriptomics:** RNA-seq, differential gene expression and pathway analysis.
-- **NGS Analysis:** Quality control, read preprocessing and sequencing workflows.
-- **Programming:** Python, biological data processing and scripting.
-- **Computational Biology:** Protein analysis, biological databases and molecular data exploration.
-- **AI in Life Sciences:** Machine learning applications in biological research.
-
-## Technical Skills
-
-| Category | Tools / Technologies |
-|---|---|
-| NGS Quality Control | FastQC |
-| Read Preprocessing | Trimmomatic |
-| Programming | Python |
-| Data Analysis | Pandas |
-| Bioinformatics | NCBI, UniProt, InterPro |
-| Development | Git, GitHub |
-| Operating Systems | Windows, Linux/WSL |
-
-## Projects
+## Featured projects
 
 ### 1. GeneScope — Bioinformatics Research Platform
+An integrated platform for gene lookup and exploration of related proteins, domains, 3D structures, drug targets and disease associations.
 
-A bioinformatics research platform for exploring genes, proteins, domains, structures, drug targets and disease associations.
+- Live application: https://research-co-pilot-us3x.vercel.app
+- Source repository: https://github.com/selva2103/GeneScope
 
-- Gene lookup and annotation.
-- Protein domain exploration.
-- Protein structure visualisation.
-- Drug target and disease association exploration.
+### 2. E. coli Whole-Genome Sequencing Analysis
+An end-to-end bacterial WGS project using paired-end ENA dataset DRR031244.
 
-**Repository:** https://github.com/selva2103/GeneScope
+Workflow: FastQC → Trimmomatic → SPAdes → QUAST / BUSCO → Bakta → AMRFinderPlus.
 
-**Live application:** https://research-co-pilot-us3x.vercel.app
+Selected results:
+- Assembly length (QUAST main statistics, contigs ≥500 bp): 4,752,950 bp
+- N50: 246,667 bp
+- BUSCO complete: 99.6% (Enterobacterales odb12)
+- Bakta-predicted CDS features: 4,426
 
-### 2. NGS Quality Control & Read Preprocessing — Internship Work
+- Repository and evidence: https://github.com/selvakumarnadar21/ecoli-wgs-analysis
 
-Currently undertaking an NGS analysis internship at Shodaka.
+### 3. NGS Read QC and Preprocessing
+Practical paired-end read processing using SRA Toolkit, FastQC and Trimmomatic on dataset SRR9075827.
 
-Areas of exposure:
-- NGS tool evaluation and selection.
-- Sequencing data quality assessment.
-- FastQC analysis.
-- Read preprocessing using Trimmomatic.
-- Understanding sequencing quality metrics.
-- Pipeline evaluation and execution.
+- Input: 961,462 read pairs
+- Both reads surviving: 908,217 pairs (94.46%)
+- Trimming parameters: LEADING:3, TRAILING:3, SLIDINGWINDOW:4:20, MINLEN:50
 
-One paired-end preprocessing exercise used Trimmomatic with `LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50`. From 961,462 input read pairs, 908,217 pairs (94.46%) survived as paired reads; 3,239 pairs (0.34%) were dropped. FastQC was run before and after trimming.
+- Workflow notes: https://github.com/selva2103/bioinformatics-portfolio/tree/main/projects/end-to-end-ngs-workflows/01-raw-read-qc-trimming
 
-**Status:** Ongoing internship.
+## Technical toolkit
+
+| Area | Tools and resources |
+|---|---|
+| NGS and genomics | FastQC, Trimmomatic, SPAdes, QUAST, BUSCO, Bakta, AMRFinderPlus |
+| Programming and data | Python, Pandas, NumPy, Linux, Bash |
+| Biological resources | NCBI, UniProt, InterPro, RefSeq, AlphaFold, RCSB PDB, Open Targets |
+| Development | Git, GitHub |
 
 ## Education
 
-**M.Sc. Bioinformatics**  
-July 2025 – April 2027 (Expected)
-
-**B.Sc. Biotechnology**  
-Patkar Varde College  
-June 2022 – March 2025
-
-## Career Interests
-
-Bioinformatics Analyst | Genomics Analyst | NGS Analyst | Transcriptomics Analyst | Junior Computational Biologist | Bioinformatics Research Assistant
+- **M.Sc. Bioinformatics** — July 2025 to April 2027 (expected)
+- **B.Sc. Biotechnology** — Patkar Varde College, June 2022 to March 2025
 
 ## Connect
 
+- LinkedIn: https://www.linkedin.com/in/selvakumar-james-nadar-10a8622b3/
 - GitHub: https://github.com/selva2103
-- LinkedIn: https://www.linkedin.com/in/selvakumar-james-nadar/
-- Email: nadarselvak@gmail.com
+- Email: selva21dec@gmail.com
 
+---
 
-## End-to-End NGS Workflows
-
-A structured documentation repository covering raw-read QC and trimming, microbial assembly/annotation, E. coli DNA-seq alignment, a separate SNP identification practical, and RNA-seq quantification.
-
-[Explore NGS workflow documentation](https://github.com/selva2103/bioinformatics-portfolio/tree/main/projects/end-to-end-ngs-workflows)
+The portfolio highlights selected academic, training and independent projects. For detailed methods, datasets, results and supporting files, follow the linked project repositories.
