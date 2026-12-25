@@ -1,32 +1,223 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Selvakumar Nadar — Bioinformatics portfolio in genomics, transcriptomics, NGS and computational biology.">
-<title>Selvakumar Nadar | Bioinformatics Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b1b">
+  <meta name="description" content="Selvakumar Nadar — Bioinformatics portfolio featuring genomics, NGS analysis, computational biology, GeneScope and bacterial whole-genome sequencing.">
+  <meta property="og:title" content="Selvakumar Nadar | Bioinformatics">
+  <meta property="og:description" content="Genomics, next-generation sequencing and computational biology projects.">
+  <meta property="og:type" content="website">
+  <title>Selvakumar Nadar | Bioinformatics & Computational Biology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav"><a class="brand" href="#home"><b>SN</b> Selvakumar Nadar</a><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact ↗</a></nav></header>
-<main>
-<section class="hero" id="home"><div><p class="eyebrow">BIOINFORMATICS · COMPUTATIONAL BIOLOGY</p><h1>Turning biological data into <em>meaningful insight.</em></h1><p class="intro">I'm Selvakumar, an M.Sc. Bioinformatics student and biotechnology graduate building practical skills across genomics, transcriptomics, next-generation sequencing and computational biology.</p><div class="actions"><a class="button primary" href="#projects">Explore my work ↓</a><a class="button secondary" href="https://github.com/selva2103" target="_blank">GitHub profile ↗</a></div><p class="meta">Mumbai, India · M.Sc. Bioinformatics · Expected 2027</p></div><div class="art"><div class="helix">⌬</div><span>A · T · G · C</span></div></section>
-<div class="ribbon"><span>01　GENOMICS</span><span>02　TRANSCRIPTOMICS</span><span>03　NGS ANALYSIS</span><span>04　COMPUTATIONAL BIOLOGY</span></div>
-<section class="section" id="about"><label>01 / ABOUT</label><div><h2>Curious about biology.<br><em>Driven by computation.</em></h2><p>My background combines biotechnology and bioinformatics. I am developing hands-on experience in sequencing quality control, read preprocessing, biological databases and computational research tools. I am currently pursuing an M.Sc. in Bioinformatics (July 2025 – expected April 2027) and undertaking an NGS analysis internship at Shodaka.</p></div></section>
-<section class="section shaded" id="skills"><label>02 / TOOLKIT</label><div><h2>Tools &amp; areas<br><em>I'm working with.</em></h2><div class="cards"><article><b>Sequencing &amp; QC</b><p>FastQC · Trimmomatic · NGS quality assessment · Read preprocessing</p></article><article><b>Programming &amp; data</b><p>Python fundamentals · Pandas · Data handling · Linux / WSL</p></article><article><b>Biological resources</b><p>NCBI · UniProt · InterPro · RefSeq · Protein structure resources</p></article><article><b>Research interests</b><p>Genomics · RNA-seq · Transcriptomics · Variant interpretation · AI in life sciences</p></article></div><small>Skills are presented by current exposure and learning focus, not as claims of production-level expertise.</small></div></section>
-<section class="section" id="projects"><label>03 / SELECTED WORK</label><div><h2>Projects &amp;<br><em>practical learning.</em></h2>
-<article class="project"><div class="project-head"><span>PUBLIC SHOWCASE</span><span>01 / PLATFORM</span></div><h3>GeneScope</h3><p>A bioinformatics research platform for exploring genes, protein domains, structures, drug targets and disease associations.</p><ul><li>Gene lookup and annotation</li><li>Protein domain and structure exploration</li><li>Drug-target and disease-association views</li></ul><p class="tags">Gene annotation　·　UniProt　·　InterPro　·　AlphaFold</p>
-<div class="project-gallery">
-<figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/home.png" alt="GeneScope home page"><figcaption>Platform overview</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/search.png" alt="GeneScope gene search results"><figcaption>Gene search</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/structure.png" alt="GeneScope interactive protein structure view"><figcaption>Protein structure</figcaption></figure>
-<figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/diseases.png" alt="GeneScope disease association view"><figcaption>Disease associations</figcaption></figure>
-</div><a href="https://research-co-pilot-us3x.vercel.app" target="_blank">Live application ↗</a>　<a href="https://github.com/selva2103/GeneScope" target="_blank">Repository ↗</a></article>
-<article class="project"><div class="project-head"><span>INTERNSHIP WORK</span><span>02 / NGS ANALYSIS</span></div><h3>NGS Quality Control &amp; Read Preprocessing</h3><p>Hands-on work from the Shodaka NGS analysis internship, including tool curation, suitability assessment and execution of quality-control and preprocessing steps on paired-end sequencing data.</p><ul><li>Downloaded public sequencing data with SRA Toolkit (SRR9075827).</li><li>Ran FastQC on raw reads and reviewed per-base quality, GC content and adapter-related signals.</li><li>Performed paired-end read preprocessing with Trimmomatic using LEADING:3, TRAILING:3, SLIDINGWINDOW:4:20 and MINLEN:50.</li><li>Ran FastQC again on trimmed outputs to compare quality before and after preprocessing.</li></ul><div class="metrics"><div><strong>961,462</strong><span>Input read pairs</span></div><div><strong>908,217</strong><span>Both reads survived</span></div><div><strong>94.46%</strong><span>Both-surviving rate</span></div><div><strong>0.34%</strong><span>Dropped pairs</span></div></div><p class="tags">SRA Toolkit　·　FastQC　·　Trimmomatic　·　Paired-end NGS</p><small>Internship ongoing (started November 2026). The figures above describe one preprocessing run, not overall internship performance.</small><p class="tags"><a href="https://github.com/selva2103/bioinformatics-portfolio/tree/main/projects/end-to-end-ngs-workflows" target="_blank">Explore documented NGS workflow tracks and project structure ↗</a></p></article>
-</div></section>
-<section class="section shaded" id="experience"><label>04 / EXPERIENCE &amp; EDUCATION</label><div><h2>Learning through<br><em>research and practice.</em></h2><div class="timeline"><article><small>NOV 2026 — PRESENT</small><div><h3>NGS Analysis Intern · Shodaka</h3><p>Evaluating and curating tools for NGS workflows, reviewing suitability for pipeline stages, and gaining hands-on exposure to quality control and read preprocessing.</p></div></article><article><small>JUL 2025 — APR 2027</small><div><h3>M.Sc. Bioinformatics</h3><p>Postgraduate study in bioinformatics. Expected completion: April 2027.</p></div></article><article><small>JUN 2022 — MAR 2025</small><div><h3>B.Sc. Biotechnology · Patkar Varde College</h3><p>Undergraduate foundation in biotechnology and life sciences.</p></div></article></div></div></section>
-<section class="section"><label>05 / INTERESTS</label><div><h2>Questions I want<br><em>to explore next.</em></h2><div class="interest">RNA-seq &amp; differential expression</div><div class="interest">Genomic variant analysis</div><div class="interest">Functional annotation</div><div class="interest">Reproducible NGS workflows</div><div class="interest">Python for biological data</div><div class="interest">AI applications in biology</div><small>These are learning and career interests, not claims of completed specialist projects.</small></div></section>
-<section class="contact" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Interested in biology<br>and better ways to <em>analyse it?</em></h2><p>I'm open to suitable entry-level bioinformatics, genomics, NGS and research opportunities, as well as collaborations and learning discussions.</p><div class="actions"><a class="button primary" href="https://github.com/selva2103" target="_blank">GitHub ↗</a><a class="button secondary" href="https://www.linkedin.com/in/selvakumar-james-nadar/" target="_blank">LinkedIn ↗</a><a class="button secondary" href="mailto:nadarselvak@gmail.com">Email ↗</a></div></section>
-</main><footer>© 2026 Selvakumar Nadar <a href="#home">Back to top ↑</a></footer>
-</body></html>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Selvakumar Nadar home">
+      <span class="brand-mark">SN<span>.</span></span>
+      <span class="brand-name">Selvakumar Nadar</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> BIOINFORMATICS <i>/</i> GENOMICS <i>/</i> COMPUTATIONAL BIOLOGY</div>
+        <h1>Exploring biology<br>through <em>data & discovery.</em></h1>
+        <p class="hero-description">I'm Selvakumar, an M.Sc. Bioinformatics student with a background in Biotechnology. I work across NGS analysis, genome annotation, biological databases and computational tools that make complex biological data easier to explore.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span>↓</span></a>
+          <a class="button button-outline" href="https://www.linkedin.com/in/selvakumar-james-nadar-10a8622b3/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><b class="status-dot"></b> Open to relevant opportunities</span>
+          <span>Mumbai, India</span>
+          <span>M.Sc. Bioinformatics · 2025–2027</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Scientific illustration of a DNA double helix and genomic data">
+        <div class="visual-topline"><span>MOLECULAR DATA / 01</span><span>ATGC · 01—24</span></div>
+        <svg class="helix-art" viewBox="0 0 520 520" role="img" aria-label="Stylised DNA double helix with nucleotide base pairs">
+          <defs>
+            <linearGradient id="strandA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a6f3d6"/><stop offset="1" stop-color="#36ad96"/></linearGradient>
+            <linearGradient id="strandB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7aa9e8"/><stop offset="1" stop-color="#7be0ce"/></linearGradient>
+            <filter id="softGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <g opacity=".22" stroke="#8acfc0" stroke-width="1">
+            <path d="M50 70H470M50 150H470M50 230H470M50 310H470M50 390H470M50 470H470"/>
+            <path d="M90 40V480M170 40V480M250 40V480M330 40V480M410 40V480"/>
+          </g>
+          <g fill="none" stroke="#8acfc0" stroke-width="1.2" opacity=".16">
+            <circle cx="260" cy="260" r="210"/><circle cx="260" cy="260" r="165"/><circle cx="260" cy="260" r="120"/>
+          </g>
+          <path d="M150 48 C440 112 440 208 260 260 C80 312 80 408 370 472" fill="none" stroke="url(#strandA)" stroke-width="9" stroke-linecap="round" filter="url(#softGlow)"/>
+          <path d="M370 48 C80 112 80 208 260 260 C440 312 440 408 150 472" fill="none" stroke="url(#strandB)" stroke-width="9" stroke-linecap="round" filter="url(#softGlow)"/>
+          <g stroke="#d3f5e8" stroke-width="3" opacity=".72">
+            <path d="M205 65L315 65"/><path d="M265 104L255 104"/><path d="M320 145L200 145"/>
+            <path d="M350 187L170 187"/><path d="M315 228L205 228"/><path d="M260 260H260"/>
+            <path d="M205 292L315 292"/><path d="M170 333L350 333"/><path d="M200 375L320 375"/>
+            <path d="M255 416L265 416"/><path d="M315 455L205 455"/>
+          </g>
+          <g font-family="DM Mono, monospace" font-size="12" font-weight="500" fill="#d8f4e9">
+            <text x="112" y="70">A</text><text x="388" y="70">T</text>
+            <text x="162" y="150">C</text><text x="342" y="150">G</text>
+            <text x="190" y="230">G</text><text x="330" y="230">C</text>
+            <text x="190" y="310">T</text><text x="330" y="310">A</text>
+            <text x="162" y="390">A</text><text x="342" y="390">T</text>
+            <text x="112" y="470">G</text><text x="388" y="470">C</text>
+          </g>
+          <g fill="#a6f3d6">
+            <circle cx="150" cy="48" r="5"/><circle cx="370" cy="48" r="5"/>
+            <circle cx="260" cy="260" r="7"/><circle cx="370" cy="472" r="5"/><circle cx="150" cy="472" r="5"/>
+          </g>
+        </svg>
+        <div class="visual-tag tag-top"><span class="tag-icon">⌬</span><span>GENOME<br><b>SEQUENCE</b></span></div>
+        <div class="visual-tag tag-bottom"><span class="tag-icon">⌘</span><span>DATA<br><b>ANNOTATION</b></span></div>
+        <div class="visual-caption"><span>DNA</span><span>RNA</span><span>PROTEIN</span><span>INSIGHT</span></div>
+      </div>
+    </section>
+
+    <div class="field-strip" aria-label="Research areas">
+      <span>GENOME ANALYSIS</span><b>·</b><span>TRANSCRIPTOMICS</span><b>·</b><span>PROTEIN BIOINFORMATICS</span><b>·</b><span>NGS WORKFLOWS</span><b>·</b><span>COMPUTATIONAL BIOLOGY</span>
+    </div>
+
+    <section class="content-section about-section" id="about">
+      <div class="section-index"><span>01</span><small>PROFILE</small></div>
+      <div class="section-main">
+        <p class="section-kicker">A LITTLE ABOUT ME</p>
+        <h2>Biology gives us the questions.<br><em>Computation helps us explore them.</em></h2>
+        <div class="about-grid">
+          <p class="large-copy">My academic foundation is in Biotechnology, and my current postgraduate focus is Bioinformatics. I’m building practical experience in sequencing data analysis, genome assembly and annotation, biological data interpretation, and research-oriented software.</p>
+          <div class="about-notes">
+            <div><span class="note-number">01</span><p>Interested in turning sequencing data into interpretable biological results.</p></div>
+            <div><span class="note-number">02</span><p>Enjoy connecting biological databases, computational tools and reproducible workflows.</p></div>
+            <div><span class="note-number">03</span><p>Building a project portfolio across genomics, transcriptomics and protein informatics.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section expertise-section" id="expertise">
+      <div class="section-index"><span>02</span><small>TOOLKIT</small></div>
+      <div class="section-main">
+        <p class="section-kicker">TOOLS & RESEARCH AREAS</p>
+        <h2>From sequence reads<br>to <em>biological context.</em></h2>
+        <div class="expertise-grid">
+          <article class="expertise-card">
+            <div class="expertise-icon">⌁</div><p class="card-index">01 / SEQUENCING</p>
+            <h3>NGS & Genomics</h3>
+            <p>Read quality control, preprocessing, de novo assembly, assembly assessment and genome annotation.</p>
+            <div class="chip-list"><span>FastQC</span><span>Trimmomatic</span><span>SPAdes</span><span>QUAST</span><span>BUSCO</span><span>Bakta</span><span>AMRFinderPlus</span></div>
+          </article>
+          <article class="expertise-card">
+            <div class="expertise-icon">⌬</div><p class="card-index">02 / BIOLOGICAL DATA</p>
+            <h3>Protein & Databases</h3>
+            <p>Gene and protein exploration, domain annotation, structure resources and biological evidence.</p>
+            <div class="chip-list"><span>NCBI</span><span>UniProt</span><span>InterPro</span><span>RefSeq</span><span>AlphaFold</span><span>RCSB PDB</span><span>Open Targets</span></div>
+          </article>
+          <article class="expertise-card">
+            <div class="expertise-icon">{ }</div><p class="card-index">03 / COMPUTATION</p>
+            <h3>Programming & Data</h3>
+            <p>Working with biological datasets, command-line tools and reproducible project environments.</p>
+            <div class="chip-list"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Linux</span><span>Bash</span><span>Git</span><span>GitHub</span></div>
+          </article>
+        </div>
+        <p class="expertise-footnote">A growing toolkit applied through academic work, guided training and independent projects.</p>
+      </div>
+    </section>
+
+    <section class="content-section projects-section" id="projects">
+      <div class="section-index"><span>03</span><small>SELECTED WORK</small></div>
+      <div class="section-main">
+        <p class="section-kicker">PROJECTS & PRACTICAL WORK</p>
+        <h2>Exploring data.<br><em>Building useful tools.</em></h2>
+
+        <article class="featured-project genescope-project">
+          <div class="project-topline"><span>01 / BIOINFORMATICS PLATFORM</span><span class="project-status"><i></i> LIVE APPLICATION</span></div>
+          <div class="project-heading"><div><h3>GeneScope</h3><p class="project-subtitle">A unified environment for gene-to-protein exploration.</p></div><div class="project-symbol">⌬</div></div>
+          <p class="project-description">GeneScope brings together biological resources to help explore gene-associated proteins, protein domains, 3D structures, drug targets and disease associations through a single research interface.</p>
+          <div class="feature-points"><span>Gene lookup</span><span>Protein domains</span><span>3D structures</span><span>Drug targets</span><span>Disease associations</span></div>
+          <div class="screenshot-grid">
+            <figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/home.png" alt="GeneScope platform home screen" loading="lazy"><figcaption>Platform overview</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/search.png" alt="GeneScope gene search interface" loading="lazy"><figcaption>Gene exploration</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/structure.png" alt="GeneScope protein structure interface" loading="lazy"><figcaption>Protein structure</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/selva2103/GeneScope/main/screenshots/diseases.png" alt="GeneScope disease association interface" loading="lazy"><figcaption>Disease associations</figcaption></figure>
+          </div>
+          <div class="project-footer"><span class="tech-line">NCBI · UniProt · InterPro · AlphaFold · RCSB PDB · Open Targets</span><div class="project-links"><a href="https://research-co-pilot-us3x.vercel.app" target="_blank" rel="noopener noreferrer">Open live platform ↗</a><a href="https://github.com/selva2103/GeneScope" target="_blank" rel="noopener noreferrer">Source repository ↗</a></div></div>
+        </article>
+
+        <article class="featured-project ecoli-project">
+          <div class="project-topline"><span>02 / WHOLE-GENOME SEQUENCING</span><span class="project-status"><i></i> ANALYSIS COMPLETED</span></div>
+          <div class="project-heading"><div><h3><i>Escherichia coli</i> WGS Analysis</h3><p class="project-subtitle">Paired-end sequencing · ENA dataset DRR031244</p></div><div class="project-symbol">⌁</div></div>
+          <p class="project-description">An end-to-end bacterial WGS workflow covering raw-read quality assessment, trimming, de novo assembly, genome completeness, annotation and AMR-associated protein screening.</p>
+          <div class="pipeline-line"><span>FastQC</span><b>→</b><span>Trimmomatic</span><b>→</b><span>SPAdes</span><b>→</b><span>QUAST / BUSCO</span><b>→</b><span>Bakta</span><b>→</b><span>AMRFinderPlus</span></div>
+          <div class="result-grid">
+            <div><strong>4.75 Mb</strong><span>Assembly length*</span></div>
+            <div><strong>246,667 bp</strong><span>N50</span></div>
+            <div><strong>99.6%</strong><span>BUSCO complete</span></div>
+            <div><strong>4,426</strong><span>CDS features</span></div>
+          </div>
+          <div class="evidence-visuals">
+            <a href="https://raw.githubusercontent.com/selvakumarnadar21/ecoli-wgs-analysis/main/docs/figures/workflow.svg" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/selvakumarnadar21/ecoli-wgs-analysis/main/docs/figures/workflow.svg" alt="E. coli whole-genome sequencing workflow diagram" loading="lazy"><span>Workflow diagram ↗</span></a>
+            <a href="https://raw.githubusercontent.com/selvakumarnadar21/ecoli-wgs-analysis/main/docs/figures/results-dashboard.svg" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/selvakumarnadar21/ecoli-wgs-analysis/main/docs/figures/results-dashboard.svg" alt="E. coli WGS analysis results dashboard" loading="lazy"><span>Results dashboard ↗</span></a>
+          </div>
+          <p class="metric-note">*QUAST main assembly length, using contigs ≥500 bp.</p>
+          <div class="project-footer"><span class="tech-line">FastQC · Trimmomatic · SPAdes · QUAST · BUSCO · Bakta · AMRFinderPlus</span><div class="project-links"><a href="https://github.com/selvakumarnadar21/ecoli-wgs-analysis" target="_blank" rel="noopener noreferrer">View project & evidence ↗</a></div></div>
+        </article>
+
+        <article class="featured-project ngs-project">
+          <div class="project-topline"><span>03 / NGS PRACTICAL TRAINING</span><span class="project-status"><i></i> HANDS-ON WORK</span></div>
+          <div class="project-heading"><div><h3>Read Quality Control & Preprocessing</h3><p class="project-subtitle">Paired-end dataset · SRR9075827</p></div><div class="project-symbol">⌘</div></div>
+          <p class="project-description">A practical NGS exercise using SRA Toolkit, FastQC and Trimmomatic to retrieve paired-end reads, inspect quality metrics, perform quality trimming and compare the resulting read quality.</p>
+          <div class="result-grid three">
+            <div><strong>961,462</strong><span>Input read pairs</span></div>
+            <div><strong>908,217</strong><span>Both reads surviving</span></div>
+            <div><strong>94.46%</strong><span>Paired survival rate</span></div>
+          </div>
+          <div class="project-footer"><span class="tech-line">SRA Toolkit · FastQC · Trimmomatic</span><div class="project-links"><a href="https://github.com/selva2103/bioinformatics-portfolio/tree/main/projects/end-to-end-ngs-workflows/01-raw-read-qc-trimming" target="_blank" rel="noopener noreferrer">View workflow notes ↗</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section education-section" id="education">
+      <div class="section-index"><span>04</span><small>BACKGROUND</small></div>
+      <div class="section-main">
+        <p class="section-kicker">EDUCATION & DEVELOPMENT</p>
+        <h2>Grounded in life science.<br><em>Growing through computation.</em></h2>
+        <div class="education-list">
+          <article><div class="education-date">JUL 2025 — APR 2027</div><div><h3>M.Sc. Bioinformatics</h3><p>Postgraduate study in bioinformatics, computational biology and biological data analysis.</p><span>Expected completion · 2027</span></div></article>
+          <article><div class="education-date">JUN 2022 — MAR 2025</div><div><h3>B.Sc. Biotechnology</h3><p>Patkar Varde College · Foundation in biotechnology and life sciences.</p><span>Undergraduate degree</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-orbit orbit-one"></div><div class="contact-orbit orbit-two"></div>
+      <div class="contact-content">
+        <p class="section-kicker">LET'S CONNECT</p>
+        <h2>Curious minds.<br><em>Meaningful discoveries.</em></h2>
+        <p>Open to relevant opportunities, research conversations and collaborations in bioinformatics, genomics, NGS and computational biology.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:selva21dec@gmail.com">Email me <span>↗</span></a>
+          <a class="button button-light-outline" href="https://www.linkedin.com/in/selvakumar-james-nadar-10a8622b3/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a class="button button-light-outline" href="https://github.com/selva2103" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+        </div>
+        <a class="contact-email" href="mailto:selva21dec@gmail.com">selva21dec@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#home">SN<span>.</span></a><span>© 2026 Selvakumar Nadar · Bioinformatics & Computational Biology</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
